@@ -1,0 +1,352 @@
+.work-sans {
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+
+/* header start */
+header {
+  display: flex;
+  justify-content: space-around;
+  background-color: rgba(255, 248, 243, 1);
+  margin-top: 20px;
+}
+
+.logo {
+  /* margin-left: -80px; */
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.logo1 {
+  color: rgba(253, 110, 10, 1);
+}
+
+/* header end */
+
+/* hero start */
+#hero {
+  height: 500px;
+  display: flex;
+  justify-content: space-between;
+  background-color: rgba(255, 248, 243, 1);
+}
+
+.vertical-img {
+  margin-top: 40px;
+  margin-left: 30px;
+  width: 90px;
+  height: 520px;
+
+}
+
+.vertical-img img {
+  width: 100%;
+  height: 100%;
+}
+
+.hero-content {
+  max-width: 400px;
+  margin-top: 140px;
+  /* margin-left: 80px; */
+}
+
+.hero-content h3 {
+  font-size: 28px;
+  font-weight: 400;
+  opacity: 0.7;
+  margin-bottom: 15px;
+}
+
+.hero-content h1 {
+  font-size: 45px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 12px;
+  opacity: 0.5;
+  margin-bottom: 15px;
+}
+
+.hero-img {
+  max-width: 390px;
+
+}
+
+.hero-img img {
+  width: 100%;
+  background-image: url(/images/header_bg.png);
+}
+
+.hero-btn {
+  height: 45px;
+  width: 150px;
+  border: none;
+  border-radius: 4px;
+  background-color: rgba(253, 110, 10, 1);
+  color: white;
+}
+
+.hero-btn1 {
+  height: 45px;
+  width: 150px;
+  border: 1px solid rgba(253, 110, 10, 1);
+  border-radius: 4px;
+  color: rgba(253, 110, 10, 1);
+}
+
+/* hero end */
+
+
+/* about start */
+
+.about {
+  width: 658px;
+  margin: auto;
+  text-align: center;
+  background-color: rgba(255, 248, 243, 1);
+  margin-top: 50px;
+  padding: 80px;
+
+}
+
+.about-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.about-subtitle {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 22px;
+  margin-bottom: 20px;
+  opacity: 0.6;
+}
+
+.about-Subcontent {
+  /* width: 523px; */
+  display: flex;
+  justify-content: space-evenly;
+}
+
+/* about end */
+
+
+/* experience start  */
+
+.experience {
+  width: 620px;
+  margin: 80px auto;
+  text-align: center;
+}
+
+.exp-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.exp-subtitle {
+  font-size: 12px;
+  opacity: 0.6;
+}
+
+/* experience end  */
+
+/* Card start */
+
+.card {
+  width: 800px;
+  display: flex;
+  justify-content: space-evenly;
+  margin: auto;
+  gap: 15px;
+}
+
+.card-content {
+  width: 178px;
+  background-color: rgba(255, 255, 255, 1);
+  border: 1px solid beige;
+  box-shadow: thistle;
+  border-radius: 8px;
+  padding: 30px;
+}
+
+.cardTitle {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.card-subtitle {
+  font-size: 12px;
+  margin-bottom: 10px;
+  opacity: 0.7;
+}
+
+.card-img {
+  margin-bottom: 15px;
+}
+
+/* Education start */
+
+#resume {
+  width: 800px;
+  /* display: flex;
+  justify-content: center;
+  flex-direction: column; */
+  margin: 70px auto;
+  text-align: center;
+}
+
+#resume h1 {
+  font-size: 25px;
+  font-weight: 600;
+  margin: 30px;
+}
+
+.resume-content {
+  display: flex;
+  justify-content: space-between;
+}
+
+.education {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: left;
+}
+
+.education h1 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.edu-content {
+  width: 342px;
+  text-align: left;
+}
+
+.edu-content h2 {
+  font-size: 14px;
+  /* margin-bottom: 15px; */
+}
+
+.edu-content h4 {
+  font-size: 10px;
+  margin-bottom: 15px;
+  opacity: 0.6;
+}
+
+.edu-content p {
+  font-size: 10px;
+  opacity: 0.8;
+}
+
+
+.myExperience {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: left;
+}
+
+.exp-content {
+  width: 342px;
+  text-align: left;
+}
+
+.myExperience h1 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.exp-content h2 {
+  font-size: 14px;
+}
+
+.exp-content h4 {
+  font-size: 10px;
+  margin-bottom: 15px;
+  opacity: 0.6;
+}
+
+.exp-content p {
+  font-size: 10px;
+  opacity: 0.8;
+}
+
+.cv-btn {
+  height: 45px;
+  width: 150px;
+  border: none;
+  border-radius: 4px;
+  background-color: rgba(253, 110, 10, 1);
+  color: white;
+  margin-top: 35px;
+}
+
+/* Education end */
+
+/* connet start */
+
+#connetSec {
+  width: 800px;
+  /* display: flex;
+  justify-content: space-between; */
+  margin: 50px auto;
+}
+
+.connect-content {
+  /* width: 375px; */
+  display: flex;
+  justify-content: space-between;
+}
+
+.connect-content h1 {
+  margin-bottom: 20px;
+}
+
+.connect-content p {
+  width: 375px;
+  font-size: 12px;
+  opacity: 0.6;
+  margin-bottom: 20px;
+}
+
+.social-icon {
+  font-size: 20px;
+}
+
+.contect-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contect-form form input {
+  height: 42px;
+}
+
+.contect-form form textarea {
+  height: 120px;
+}
+
+.contect-form form button {
+  height: 45px;
+  width: 150px;
+  border: none;
+  border-radius: 4px;
+  background-color: rgba(253, 110, 10, 1);
+  color: white;
+  /* margin-top: 10px; */
+}
