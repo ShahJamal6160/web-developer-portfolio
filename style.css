@@ -1,9 +1,12 @@
-.work-sans {
-  font-family: "Work Sans", sans-serif;
+.open-sans-normal {
+  font-family: "Open Sans", sans-serif;
   font-optical-sizing: auto;
-  font-weight: <weight>;
+  font-weight: 400;
   font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
 }
+
 
 * {
   margin: 0;
@@ -12,24 +15,69 @@
 
 
 /* header start */
-header {
+/* header {
   display: flex;
   justify-content: space-around;
   background-color: rgba(255, 248, 243, 1);
   margin-top: 20px;
-}
+} */
 
-.logo {
-  /* margin-left: -80px; */
+/* .logo {
   font-size: 28px;
   font-weight: 800;
+} */
+
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px 200px;
+}
+
+nav h3 {
+  font-size: 50px;
+  +size-adjust: ;
+  font-weight: 800;
+}
+
+nav ul {
+  display: flex;
+}
+
+nav ul li {
+  list-style: none;
+  margin-right: 50px;
+
+}
+
+nav li a {
+  text-decoration: none;
+
+}
+
+.dark-2 {
+  color: #474747;
 }
 
 .logo1 {
   color: rgba(253, 110, 10, 1);
 }
 
+
+.btn-primary {
+  background-color: rgba(253, 110, 10, 1);
+  font-weight: bold;
+  font-size: 20px;
+  padding: 18px 35px;
+  border-radius: 5px;
+  border: none;
+}
+
 /* header end */
+
+
+
 
 /* hero start */
 #hero {
@@ -46,6 +94,7 @@ header {
   height: 520px;
 
 }
+
 
 .vertical-img img {
   width: 100%;
@@ -167,6 +216,7 @@ header {
 
 .card {
   width: 800px;
+  /* background: #323330; */
   display: flex;
   justify-content: space-evenly;
   margin: auto;
@@ -191,6 +241,7 @@ header {
   font-size: 12px;
   margin-bottom: 10px;
   opacity: 0.7;
+  text-align: justify;
 }
 
 .card-img {
@@ -300,20 +351,22 @@ header {
 /* connet start */
 
 #connetSec {
-  width: 800px;
-  /* display: flex;
-  justify-content: space-between; */
-  margin: 50px auto;
+
+  background-color: antiquewhite;
+  height: 522px;
 }
 
 .connect-content {
-  /* width: 375px; */
+  width: 800px;
+  margin: 50px auto;
   display: flex;
   justify-content: space-between;
 }
 
 .connect-content h1 {
+  margin-top: 30px;
   margin-bottom: 20px;
+  /* max-width: 20px 20px; */
 }
 
 .connect-content p {
@@ -348,5 +401,5 @@ header {
   border-radius: 4px;
   background-color: rgba(253, 110, 10, 1);
   color: white;
-  /* margin-top: 10px; */
+  margin-bottom: 30px;
 }
